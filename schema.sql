@@ -38,3 +38,13 @@ CREATE TABLE Notes(
     FOREIGN KEY (contact_id) REFERENCES Contacts(id) ON DELETE CASCADE,
     FOREIGN KEY (created_by) REFERENCES Users(id)
 )ENGINE=InnoDB;
+
+INSERT INTO Users (firstname, lastname, password, email, role, created_at)
+VALUES (
+    'Admin',
+    'User',
+    '$2a$12$PkxPI2ibBoK6SybwYAMKQuAihWlUGVg9qsYhXARrosUYVlD993zpa',
+    'admin@project2.com',
+    'Admin',
+    NOW()
+);
