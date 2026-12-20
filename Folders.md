@@ -1,6 +1,6 @@
 dolphin-crm/
 
-schema.sql            (Not added as yet)
+schema.sql            (database)
 config.php            (DB connection)
 index.php             (login)
 dashboard.php         (the shell)
