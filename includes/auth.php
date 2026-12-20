@@ -1,5 +1,5 @@
 <?php
-require_once__DIR__ . '/response.php';
+require_once __DIR__ . '/response.php';
 
 if (session_status()=== PHP_SESSION_NONE){
     session_start();
