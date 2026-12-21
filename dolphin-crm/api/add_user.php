@@ -2,7 +2,7 @@
 require_once __DIR__ . '/../includes/auth.php';
 require_once __DIR__ . '/../includes/db.php';
 
-require_admin();
+requires_admin();
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     http_response_code(405);
@@ -68,4 +68,4 @@ try {
     respond(false, 'Could not save the user. Please try again.');
 }
 
-respond(true, 'User added successfully.');
+respond(true, 'User added successfully.', ['redirect_page' => 'views/users.php?added=1']);

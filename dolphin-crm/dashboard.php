@@ -6,7 +6,7 @@ if (!is_logged_in()) {
     header('Location: index.php');
     exit;
 }
-$fullName = trim(($_SESSION['firstname'] ?? '') . ' ' . ($_SESSION['lastname'] ?? ''));
+$fullName = $_SESSION['name'] ?? trim(($_SESSION['firstname'] ?? '') . ' ' . ($_SESSION['lastname'] ?? ''));
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -15,6 +15,8 @@ $fullName = trim(($_SESSION['firstname'] ?? '') . ' ' . ($_SESSION['lastname'] ?
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Dolphin CRM</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/view-contacts.css">
 </head>
 <body>
     <header class="topbar">
@@ -39,6 +41,8 @@ $fullName = trim(($_SESSION['firstname'] ?? '') . ' ' . ($_SESSION['lastname'] ?
     </div>
 
     <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/contact-details.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
             loadPage('views/home.php');

@@ -14,20 +14,16 @@ async function loadPage(url) {
 
         const data = await response.text();
         content.innerHTML = data;
+        if (window.initDashboard) { window.initDashboard(content); }
         window.currentPage = url;
+        document.querySelectorAll('#sidebar .nav-link').forEach(function(link) {
+            link.classList.toggle('active', link.getAttribute('data-page') === url);
+        });
     } catch (error) {
         console.error('fetch failed:', error);
         content.innerHTML = '<div class="form-message error">Could not load this page</div>'
     }
 }
-
-document.addActionListener('click', function(e) {
-    const link = e.target.closest('[data-page]');
-    if (!link) return;
-    e.preventDefault();
-    let url = e.target.getAttribute('data-page');
-    loadPage(url);
-});
 
 async function postForm(url, data) {
 

@@ -2,7 +2,7 @@
 require_once __DIR__ . '/../includes/auth.php';
 require_once __DIR__ . '/../includes/db.php';
 
-require_admin();
+requires_admin();
 
 $stmt = $pdo->query(
     'SELECT id, firstname, lastname, email, role, created_at

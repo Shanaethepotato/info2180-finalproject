@@ -27,7 +27,7 @@ if (isset($_SESSION['user_id'])) {
                 <button type="Submit" class="btn btn-primary btn-block">Login</button>
             </form>
         </main>
-        <footer class="login-footer">Copyright 2026 Dolphin CRM</footer>
+        <footer class="login-footer">Copyright &copy; 2026 Dolphin CRM</footer>
         <script src= "js/auth.js"></script>
     </body>
 </head>

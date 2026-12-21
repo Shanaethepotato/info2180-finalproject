@@ -1,17 +1,16 @@
 <?php
+// views/add_user.php - New User form (admin only). HTML fragment loaded into #content by js/app.js
 require_once __DIR__ . '/../includes/auth.php';
-
-if (($_SESSION['role'] ?? '') !== 'Admin') {
-    http_response_code(403);
-    echo '<p class="message error">Admin access required.</p>';
-    exit;
-}
+requires_admin();
+header('Cache-Control: no-store');
 ?>
-<h1 class="page-title">New User</h1>
+<div class="page-header">
+    <h1 class="page-title">New User</h1>
+</div>
 
-<div id="add-user-message" class="message" role="alert"></div>
+<form class="card form-grid" data-ajax data-reset action="api/add_user.php" method="post" novalidate>
+    <div class="form-message" style="grid-column: 1 / -1;"></div>
 
-<form id="add-user-form" class="card form-grid" novalidate>
     <label>First Name
         <input type="text" name="firstname" placeholder="Jane" maxlength="100" required>
     </label>

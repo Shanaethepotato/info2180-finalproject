@@ -1,32 +1,33 @@
 .contact-details {
-    max-width: 900px;
+    max-width: 1125px;
 }
 
 .contact-details .contact-header {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 .contact-details h1 {
-    margin: 0 0 5px 0;
-    font-size: 24px;
+    margin: 0 0 6.2px 0;
+    font-size: 30px;
 }
 
 .contact-details .small-text {
     margin: 2px 0;
-    font-size: 12px;
+    font-size: 15px;
     color: #6b7280;
 }
+
 
 /*all of the buttons*/
 
 .contact-details button {
     border: none;
-    border-radius: 4px;
-    padding: 8px 14px;
-    font-size: 13px;
+    border-radius: 5px;
+    padding: 10px 17.5px;
+    font-size: 16.2px;
     font-weight: bold;
 }
 
@@ -43,31 +44,34 @@
 .contact-details .note-button {
     background-color: #4f46e5;
     color: white;
-    margin-top: 10px;
+    margin-top: 12.5px;
 }
 
 .contact-details button:hover {
     opacity: 0.85;
 }
 
-.contact-details .details-area, .contact-details .notes-area {
+.contact-details .details-area,
+.contact-details .notes-area {
     background-color: rgb(232, 232, 237);
     border: 1px solid #878787;
-    border-radius: 6px;
-    padding: 20px;
-    margin-bottom: 20px;
+    border-radius: 7.5px;
+    padding: 25px;
+    margin-bottom: 25px;
 }
 
+
 /*details area*/
+
 .contact-details .details-area {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20px;
+    gap: 25px;
 }
 
 .contact-details .label {
-    margin: 0 0 4px 0;
-    font-size: 12px;
+    margin: 0 0 5px 0;
+    font-size: 15px;
     font-weight: bold;
     color: #6b7280;
 }
@@ -78,38 +82,42 @@
 
 .contact-details h2 {
     margin-top: 0;
-    font-size: 18px;
+    font-size: 22.5px;
 }
 
 .contact-details .note {
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 
 .contact-details .note p {
-    margin: 3px 0;
+    margin: 3.8px 0;
 }
 
 .contact-details .note-author {
     font-weight: bold;
 }
 
+
 /*note area */
+
 .contact-details .add-note {
     background-color: #f3f4f6;
-    padding: 15px;
-    border-radius: 4px;
+    padding: 18.8px;
+    border-radius: 5px;
 }
 
 .contact-details textarea {
     width: 100%;
-    height: 80px;
-    padding: 8px;
+    height: 100px;
+    padding: 10px;
     border: 1px solid #ffffff;
-    border-radius: 4px;
+    border-radius: 5px;
     box-sizing: border-box;
 }
 
+
 /* error message */
+
 .contact-error {
     color: #b91c1c;
     font-weight: bold;
