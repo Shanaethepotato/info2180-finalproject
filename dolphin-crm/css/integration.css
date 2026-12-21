@@ -1,0 +1,39 @@
+/* Supplement the existing team styles with consistent shell and form layout. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #f2f4f7; color: #1f2937; font-family: Arial, sans-serif; }
+.topbar { min-height: 64px; padding: 16px 24px; background: #182230; color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.topbar .brand { font-size: 20px; font-weight: bold; }
+.topbar .topbar-user { font-size: 14px; }
+.layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); min-height: calc(100vh - 64px); }
+.sidebar { background: #fff; padding: 20px 14px; border-right: 1px solid #ddd; }
+.sidebar .nav-link { display: block; color: #374151; text-decoration: none; padding: 12px 10px; border-radius: 5px; margin-bottom: 5px; }
+.sidebar .nav-link:hover, .sidebar .nav-link.active { background: #e8e5fb; color: #5146d9; }
+.sidebar hr { border: 0; border-top: 1px solid #ddd; margin: 15px 0; }
+#content { min-width: 0; background: #f2f4f7; }
+.integration-page { padding: 24px; }
+.integration-page .page-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.integration-page .page-title { font-size: 26px; margin: 0; }
+.integration-page .card { background: #fff; padding: 20px; border: 1px solid #e0e3e8; border-radius: 7px; }
+.integration-page .btn { display: inline-block; background: #5146d9; color: white; text-decoration: none; font-weight: 600; border: 0; border-radius: 5px; padding: 11px 16px; font-size: 14px; cursor: pointer; }
+.integration-page .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.integration-page .form-grid label { display: flex; flex-direction: column; gap: 7px; font-size: 14px; font-weight: 600; }
+.integration-page .form-grid input, .integration-page .form-grid select { padding: 11px; min-width: 0; width: 100%; border: 1px solid #cbd5e1; border-radius: 4px; background: #fff; color: #1f2937; font: inherit; font-weight: normal; }
+.integration-page .form-grid small { color: #64748b; font-weight: normal; }
+.integration-page .form-actions { grid-column: 1 / -1; display: flex; justify-content: flex-end; }
+.integration-page .integration-table-wrap { overflow-x: auto; }
+.integration-page .data-table { border-collapse: collapse; width: 100%; text-align: left; }
+.integration-page .data-table th, .integration-page .data-table td { border-bottom: 1px solid #e5e7eb; padding: 12px; font-size: 14px; }
+.integration-page .data-table th { background: #f0f1f4; }
+.form-message { grid-column: 1 / -1; padding: 10px; border-radius: 4px; }
+.form-message:empty { display: none; }
+.form-message.error { background: #fee2e2; color: #991b1b; }
+.form-message.success { background: #dcfce7; color: #166534; }
+button:disabled { opacity: .65; cursor: wait; }
+.contact-details .note-comment { white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 720px) {
+    .layout { grid-template-columns: minmax(0, 1fr); }
+    .sidebar { border-right: 0; display: flex; flex-wrap: wrap; gap: 5px; padding: 8px; }
+    .sidebar hr { display: none; }
+    .integration-page { padding: 12px; }
+    .integration-page .form-grid { grid-template-columns: 1fr; }
+}
