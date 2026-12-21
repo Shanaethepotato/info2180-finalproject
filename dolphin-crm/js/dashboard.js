@@ -39,7 +39,7 @@
             const url = new URL(dashboard.dataset.detailsUrl, document.baseURI);
             url.searchParams.set("id", contact.id);
             link.href = url.href;
-            link.dataset.page = "contact-details";
+            link.dataset.page = url.href;
             link.dataset.contactId = String(contact.id);
             link.textContent = label;
             return link;

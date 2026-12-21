@@ -9,7 +9,7 @@ header('Cache-Control: no-store');
          data-details-url="views/contact_details.php">
     <div class="crm-dashboard-header">
         <h1>Dashboard</h1>
-        <a class="crm-add-contact" href="views/new_contact.php" data-page="new-contact">
+        <a class="crm-add-contact" href="views/new_contact.php" data-page="views/new_contact.php">
             + Add Contact
         </a>
     </div>
