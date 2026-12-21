@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/includes/response.php';
+require_once __DIR__ . 'response.php';
 
 if (session_status()=== PHP_SESSION_NONE){
     session_start();
@@ -8,7 +8,7 @@ if (session_status()=== PHP_SESSION_NONE){
 function requires_login(){
     if (!isset($_SESSION['user_id'])){
         http_response_code(401);
-        respond(false,'You are logged in.');
+        respond(false,'You are not logged in.');
     }
 };
 
