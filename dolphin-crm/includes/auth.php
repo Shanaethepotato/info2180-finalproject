@@ -6,9 +6,9 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 function requires_login() {
-    if (!isset($_SESSION['user_id'])) {
+    if (empty($_SESSION['user_id'])) {
         http_response_code(401);
-        respond(false, 'You must be logged in.');
+        respond(false, 'You are not logged in.');
     }
 }
 
